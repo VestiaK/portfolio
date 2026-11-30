@@ -64,36 +64,6 @@ export default function Home() {
           </HomeEntrance>
         </section>
 
-        <section className="content-section about-section" id="about" aria-labelledby="about-title">
-          <div className="section-heading">
-            <h2 id="about-title">Profil</h2>
-            <p>Full-stack developer dan mobile developer.</p>
-          </div>
-          <p className="about-copy">
-            Saya Kevin Dwi Mahendra. Saya mengerjakan aplikasi web dan mobile dengan perhatian
-            pada pengalaman yang jelas dan mudah digunakan.
-          </p>
-        </section>
-
-        <section className="content-section skills-section" id="skills" aria-labelledby="skills-title">
-          <div className="section-heading">
-            <h2 id="skills-title">Keahlian</h2>
-            <p>Teknologi dan pendekatan yang saya gunakan.</p>
-          </div>
-          <div className="skill-groups">
-            {skills.map((skillGroup) => (
-              <div className="skill-group" key={skillGroup.group}>
-                <h3>{skillGroup.group}</h3>
-                <ul>
-                  {skillGroup.items.map((skill) => (
-                    <li key={skill}>{skill}</li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </section>
-
         <section className="content-section projects-section" id="projects" aria-labelledby="projects-title">
           <div className="section-heading section-heading--projects">
             <div>
@@ -125,6 +95,36 @@ export default function Home() {
                   <span className="text-link">Lihat detail</span>
                 </span>
               </Link>
+            ))}
+          </div>
+        </section>
+
+        <section className="content-section about-section" id="about" aria-labelledby="about-title">
+          <div className="section-heading">
+            <h2 id="about-title">Profil</h2>
+            <p>Full-stack developer dan mobile developer.</p>
+          </div>
+          <p className="about-copy">
+            Saya Kevin Dwi Mahendra. Saya mengerjakan aplikasi web dan mobile dengan perhatian
+            pada pengalaman yang jelas dan mudah digunakan.
+          </p>
+        </section>
+
+        <section className="content-section skills-section" id="skills" aria-labelledby="skills-title">
+          <div className="section-heading">
+            <h2 id="skills-title">Keahlian</h2>
+            <p>Teknologi dan pendekatan yang saya gunakan.</p>
+          </div>
+          <div className="skill-groups">
+            {skills.map((skillGroup) => (
+              <div className="skill-group" key={skillGroup.group}>
+                <h3>{skillGroup.group}</h3>
+                <ul>
+                  {skillGroup.items.map((skill) => (
+                    <li key={skill}>{skill}</li>
+                  ))}
+                </ul>
+              </div>
             ))}
           </div>
         </section>
