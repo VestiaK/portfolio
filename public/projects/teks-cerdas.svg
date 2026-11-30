@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title description">
+  <title id="title">Contoh alur klasifikasi teks</title>
+  <desc id="description">Diagram token teks yang melewati label CRF dan menghasilkan kategori contoh. Ini ilustrasi, bukan hasil proyek terverifikasi.</desc>
+  <defs>
+    <pattern id="halftone" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.2" fill="#f2f1ee" opacity=".32"/>
+    </pattern>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M1 1 10 6 1 11" fill="none" stroke="#b94a53" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="760" fill="#101011"/>
+  <path d="M0 0h365L205 760H0z" fill="#861e29"/>
+  <path d="M820 0h380v760H640z" fill="url(#halftone)" opacity=".72"/>
+  <text x="78" y="105" fill="#f2f1ee" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="4">CONTOH EKSPERIMEN</text>
+  <text x="76" y="190" fill="#f2f1ee" font-family="Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-2">TEKS CERDAS</text>
+  <text x="80" y="235" fill="#c1bbba" font-family="Arial,sans-serif" font-size="22">spaCy tokens  /  CRF sequence labels</text>
+  <path d="M78 270h1044" stroke="#746e70" stroke-width="2"/>
+
+  <text x="88" y="326" fill="#c1bbba" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">01  TEKS</text>
+  <text x="450" y="326" fill="#c1bbba" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">02  SEKUENS</text>
+  <text x="867" y="326" fill="#c1bbba" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">03  LABEL</text>
+
+  <rect x="82" y="354" width="322" height="248" fill="#19191b" stroke="#746e70" stroke-width="2"/>
+  <rect x="82" y="354" width="322" height="8" fill="#861e29"/>
+  <text x="108" y="414" fill="#f2f1ee" font-family="Arial,sans-serif" font-size="32" font-weight="700">"Kevin membaca"</text>
+  <text x="108" y="458" fill="#f2f1ee" font-family="Arial,sans-serif" font-size="32" font-weight="700">"data hari ini"</text>
+  <rect x="108" y="492" width="116" height="42" fill="#861e29"/>
+  <rect x="236" y="492" width="138" height="42" fill="#252326" stroke="#746e70" stroke-width="2"/>
+  <text x="166" y="521" fill="#f2f1ee" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">PERSON</text>
+  <text x="305" y="521" fill="#f2f1ee" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">VERB / NOUN</text>
+  <text x="108" y="574" fill="#c1bbba" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">DATA CONTOH</text>
+
+  <path d="M416 478h40" fill="none" stroke="#b94a53" stroke-width="5" marker-end="url(#arrow)"/>
+  <rect x="470" y="354" width="298" height="248" fill="#19191b" stroke="#746e70" stroke-width="2"/>
+  <rect x="470" y="354" width="298" height="8" fill="#b94a53"/>
+  <text x="500" y="424" fill="#f2f1ee" font-family="Arial,sans-serif" font-size="68" font-weight="700">CRF</text>
+  <text x="502" y="458" fill="#c1bbba" font-family="Arial,sans-serif" font-size="17">Conditional Random Fields</text>
+  <path d="M518 520h201" fill="none" stroke="#746e70" stroke-width="4"/>
+  <path d="M518 520h201" fill="none" stroke="#b94a53" stroke-width="4" stroke-dasharray="48 52 48 53"/>
+  <circle cx="530" cy="520" r="15" fill="#861e29" stroke="#f2f1ee" stroke-width="3"/>
+  <circle cx="620" cy="520" r="15" fill="#19191b" stroke="#f2f1ee" stroke-width="3"/>
+  <circle cx="710" cy="520" r="15" fill="#861e29" stroke="#f2f1ee" stroke-width="3"/>
+  <text x="518" y="570" fill="#c1bbba" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">B-PER</text>
+  <text x="620" y="570" fill="#c1bbba" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">O</text>
+  <text x="710" y="570" fill="#c1bbba" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">B-NOUN</text>
+
+  <path d="M780 478h40" fill="none" stroke="#b94a53" stroke-width="5" marker-end="url(#arrow)"/>
+  <rect x="836" y="354" width="282" height="248" fill="#19191b" stroke="#746e70" stroke-width="2"/>
+  <rect x="836" y="354" width="282" height="8" fill="#861e29"/>
+  <text x="864" y="424" fill="#f2f1ee" font-family="Arial,sans-serif" font-size="48" font-weight="700">spaCy</text>
+  <text x="864" y="468" fill="#c1bbba" font-family="Arial,sans-serif" font-size="17">HASIL LABEL CONTOH</text>
+  <rect x="864" y="494" width="112" height="42" fill="#861e29"/>
+  <rect x="988" y="494" width="102" height="42" fill="#252326" stroke="#746e70" stroke-width="2"/>
+  <text x="920" y="522" fill="#f2f1ee" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">PERSON</text>
+  <text x="1039" y="522" fill="#f2f1ee" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">NOUN</text>
+  <text x="864" y="574" fill="#c1bbba" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">BUKAN HASIL RIIL</text>
+
+  <path d="M78 646h1044" stroke="#746e70" stroke-width="2"/>
+  <text x="80" y="690" fill="#c1bbba" font-family="Arial,sans-serif" font-size="17" letter-spacing="2">ILUSTRASI SINTETIS  /  BUKAN PROYEK TERVERIFIKASI</text>
+</svg>

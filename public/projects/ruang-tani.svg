@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#f2f1ee" opacity=".32"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="760" fill="#19191b"/>
+  <path d="M0 0h650L450 760H0z" fill="#861e29"/>
+  <path d="M720 0h480v760H510z" fill="url(#dots)"/>
+  <rect x="74" y="78" width="1052" height="602" fill="#101011" stroke="#746e70" stroke-width="2"/>
+  <path d="M74 144h1052" stroke="#746e70" stroke-width="2"/>
+  <text x="112" y="122" fill="#f2f1ee" font-family="Arial,sans-serif" font-size="28" font-weight="700">RUANG TANI / CONTOH</text>
+  <rect x="112" y="188" width="300" height="164" fill="#861e29"/>
+  <rect x="434" y="188" width="300" height="164" fill="#252326" stroke="#746e70" stroke-width="2"/>
+  <rect x="756" y="188" width="332" height="164" fill="#252326" stroke="#746e70" stroke-width="2"/>
+  <path d="M150 306h220M474 306h220M796 306h248" stroke="#f2f1ee" stroke-width="8" opacity=".76"/>
+  <path d="M112 388h976M112 454h976M112 520h976M112 586h976" stroke="#454143" stroke-width="2"/>
+  <path d="M152 414h196m-196 66h280m-280 66h226m-226 66h310" stroke="#c1bbba" stroke-width="12"/>
+  <rect x="702" y="392" width="386" height="212" fill="url(#dots)" opacity=".8"/>
+  <text x="112" y="644" fill="#c1bbba" font-family="Arial,sans-serif" font-size="20" letter-spacing="3">SAMPLE INTERFACE / NOT A SHIPPED PRODUCT</text>
+</svg>
